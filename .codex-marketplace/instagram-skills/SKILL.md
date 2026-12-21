@@ -1,6 +1,6 @@
 ---
 name: instagram-marketing
-description: "Plan, draft, audit, and publish content for Instagram. Use when the user wants to write a caption with a first-125-char hook, plan a slide-by-slide carousel, reverse-engineer the hook from a viral Reel or carousel, size hashtags the 2026 way, remove AI tells from a caption, or plan a week of Reels and carousels. Instagram requires media on every post, so the skills write the caption and the user supplies the image or video; posts publish via the Publora API draft, upload, schedule flow."
+description: "Plan, draft, audit, and publish content for Instagram. Use when the user wants to write a caption with a first-125-char hook, plan a slide-by-slide carousel, reverse-engineer the hook from a viral Reel or carousel, size hashtags the 2026 way, remove AI tells from a caption, plan a week of Reels and carousels, or make a Reel by motion transfer. Instagram requires media on every post, so the user supplies the image or video; posts publish via the Publora API flow."
 ---
 
 # Instagram Marketing Skills
@@ -20,6 +20,10 @@ the [Publora API](https://publora.com) for the media-required publish flow.
 - **Adapting cross-platform content** (a LinkedIn post, blog, YouTube script, or X thread) into a native Instagram carousel or caption -> use `ig-repurposer`
 - **Auditing and rewriting the profile** (photo, NAME field, bio, link, highlights, first-9 grid, pinned posts) -> use `ig-profile-optimizer`
 - **Reading your niche and profile stats from real data** (scan a hashtag for what is working, pull follower/post stats for you or a competitor) -> use `ig-audience-insights`
+
+**Motion transfer** (make a character still copy the movement in a video, for a
+Reel or Story) is a shared workflow, not a tenth skill: follow
+`references/motion-transfer.md`, then caption the clip with `ig-caption-writer`.
 
 ## Core pattern
 
@@ -104,7 +108,8 @@ accounts are not supported.
 
 (Canonical reference: `references/voice-rules.md`. See also
 `references/hook-formulas.md`, `references/algorithm-heuristics.md`,
-`references/hashtag-strategy.md`, and `references/media-workflow.md`.)
+`references/hashtag-strategy.md`, `references/media-workflow.md`, and
+`references/motion-transfer.md`.)
 
 ## How Instagram URLs map
 
