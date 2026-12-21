@@ -239,6 +239,14 @@ Instagram is visual-first. The Carousel Planner can generate carousel slides and
 
 Setup: drop `PIXFARO_TOKEN=pf_live_...` into your `.env`. The thin client at `lib/pixfaro_client.py` and the wrappers `lib.illustrate(prompt, kind="carousel")` / `lib.refine(image_id, instruction)` return a hosted URL that flows straight into `lib.publish(..., media_urls=[url])`. `refine` edits a prior image by its id (cheaper than regenerating); results carry `cost`, `balance_after`, and a `premium` flag so the skills never quietly spend on a pricey model.
 
+## Optional: motion transfer for Reels
+
+Give the agent a character image and a video, and it makes the character copy the video's movement:
+
+> "Make my mascot do the dance in this clip and turn it into a Reel. Character: [path]. Motion: [path]."
+
+There is no extra key to set up. The agent uses a motion transfer tool you already have connected and confirms the cost first. If you have none, it gives you a ready-to-use brief for the video app you prefer, then captions and publishes the finished clip. Details: [`references/motion-transfer.md`](references/motion-transfer.md).
+
 ## Voice rules
 
 Every skill follows these rules automatically:
@@ -269,6 +277,7 @@ Every skill follows these rules automatically:
 - [`references/algorithm-heuristics.md`](references/algorithm-heuristics.md) - 2026 Instagram ranking signals, timing, and limits
 - [`references/hashtag-strategy.md`](references/hashtag-strategy.md) - the 2026 sized-hashtag model (3-5, not 30)
 - [`references/media-workflow.md`](references/media-workflow.md) - the draft, upload, schedule media flow
+- [`references/motion-transfer.md`](references/motion-transfer.md) - make a character image copy a video's movement for a Reel
 - [`references/voice-rules.md`](references/voice-rules.md) - the canonical voice rules every skill inherits
 
 ---

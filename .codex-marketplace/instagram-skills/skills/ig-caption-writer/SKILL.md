@@ -1,6 +1,6 @@
 ---
 name: ig-caption-writer
-description: "Draft an Instagram caption with the hook in the first 125 characters, a skimmable body, and one clear CTA, using a 2026 hook formula chosen by goal (saves, shares, comments, follows). Runs the humanizer pass and, on approval, publishes with the image or video you supply via the Publora media flow. Use to caption a single image or a Reel. Not for slide-by-slide carousels (use ig-carousel-planner) or auditing a draft (use ig-humanizer --mode audit)."
+description: "Draft an Instagram caption with the hook in the first 125 characters, a skimmable body, and one clear CTA, using a 2026 hook formula chosen by goal (saves, shares, comments, follows). Runs the humanizer pass and, on approval, publishes with the image or video you supply via the Publora media flow. Use to caption a single image or a Reel, including a motion transfer Reel. Not for slide-by-slide carousels (use ig-carousel-planner) or auditing a draft (use ig-humanizer --mode audit)."
 ---
 
 # Instagram Caption Writer
@@ -16,6 +16,7 @@ clear call to action.
 - User has a single image or a Reel and needs the caption around it
 - User wants a sharper hook for a draft they already have
 - User wants a caption that auto-publishes with their media on approval
+- User wants a character image to copy the movement in a video, as a Reel
 
 ## Formulas this skill uses (caption-first shapes)
 
@@ -77,6 +78,14 @@ skill writes the supporting caption.
     runs the Publora draft then upload then schedule flow. With no media or no
     Publora key it returns a copy-paste block and a reminder to attach the media.
 
+## Optional motion transfer
+
+When the user has a character image and a clip whose movement it should copy,
+make the Reel first, then caption it. Follow `../../references/motion-transfer.md`:
+it uses a motion transfer tool connected to the agent, or gives the user a manual
+brief when there is none. Confirm the cost before generating and the finished
+clip before publishing with `kind="reel"`.
+
 ## Hard rules
 
 Global voice rules: see root `SKILL.md` Voice rules. Additional skill-specific
@@ -110,6 +119,7 @@ rules:
 - `../../references/algorithm-heuristics.md` - 2026 Instagram ranking rules
 - `../../references/hashtag-strategy.md` - the 3-5 sized hashtag recipe
 - `../../references/media-workflow.md` - the draft, upload, schedule flow
+- `../../references/motion-transfer.md` - make a character image copy a video's movement
 - `references/caption-checklist.md` - the per-caption scrub and fit list
 
 ## Related skills

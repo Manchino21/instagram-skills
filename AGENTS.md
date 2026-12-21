@@ -61,7 +61,7 @@ making changes. Conventions here are mandatory unless the user asks otherwise.
   with: `Global voice rules: see root SKILL.md Voice rules.`
 - Other root-level references: `references/hook-formulas.md` (10 Instagram
   formulas), `references/algorithm-heuristics.md`, `references/hashtag-strategy.md`,
-  and `references/media-workflow.md`.
+  `references/media-workflow.md`, and `references/motion-transfer.md`.
 - Skill-local references live in `skills/<skill>/references/`. Cite from the skill
   with bare `references/X.md`. Cite root from skills with `../../references/X.md`.
 - `ig-humanizer` has `sub-skills/` for the folded-in post-audit workflow.
@@ -84,6 +84,9 @@ making changes. Conventions here are mandatory unless the user asks otherwise.
 - **No read layer ships by default.** `ig-hook-extractor` asks the user to paste
   the caption (and slide or Reel hook). Any future Instagram-read actor stays
   gated behind `APIFY_TOKEN` with a paste fallback.
+- **Motion transfer is instructions-only.** `references/motion-transfer.md` uses
+  whichever motion transfer tool the agent has connected, with a manual brief as
+  the fallback. Keep it provider-neutral; no client in `lib/` and no new key.
 - Don't name competing third-party schedulers in committed files.
 
 ## Codex marketplace package

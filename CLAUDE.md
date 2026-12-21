@@ -66,8 +66,8 @@ otherwise.
   root SKILL.md Voice rules.`
 - Other root-level references shared across skills:
   `references/hook-formulas.md` (10 Instagram formulas),
-  `references/algorithm-heuristics.md`, `references/hashtag-strategy.md`, and
-  `references/media-workflow.md`.
+  `references/algorithm-heuristics.md`, `references/hashtag-strategy.md`,
+  `references/media-workflow.md`, and `references/motion-transfer.md`.
 - Skill-local references live in `skills/<skill>/references/`. Cite from the skill
   with bare `references/X.md`. Cite root from skills with `../../references/X.md`.
 - `ig-humanizer` has `sub-skills/` for the folded-in post-audit workflow. Don't
@@ -93,6 +93,9 @@ otherwise.
   post-read actor wired in. `ig-hook-extractor` asks the user to paste the
   caption (and slide or Reel hook). If an Instagram-read actor is added later,
   gate it behind `APIFY_TOKEN` and keep the paste fallback.
+- **Motion transfer is instructions-only.** `references/motion-transfer.md` uses
+  whichever motion transfer tool the agent has connected, with a manual brief as
+  the fallback. Keep it provider-neutral; no client in `lib/` and no new key.
 - Don't name competing third-party schedulers in committed files. The bundle is
   positioned around the Publora write integration.
 

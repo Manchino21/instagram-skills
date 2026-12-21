@@ -78,6 +78,9 @@ Set the surface with `platform_settings`:
 `videoType` is `"REELS"` (default) or `"STORIES"`. The bundle sets this
 automatically for `kind="reel"` and `kind="story"`.
 
+To make the video itself from a character image and a driving clip, see
+`motion-transfer.md`.
+
 ## Media limits (publish-time)
 
 | Item | Limit |
